@@ -1,0 +1,79 @@
+[
+  {
+        "nome":"App: Minha Lista de Tarefas",
+        "descricao": "Desenvolvido em html, css e JavaScript, O melhor app para organizar seu dia, criar listas de afazeres e aumentar sua produtividade diária de forma simples e intuitiva.",
+        "ano": 2025,
+        "linguagem": "Html, css e JavaScript",
+        "link": "https://github.com/pedrobungapaulo19/Aplicativos-/releases/download/v1.2.0/base.apk"
+    },
+      {
+        "nome":"App: Controlo Financeiro",
+        "descricao": "Desenvolvido em html, css e JavaScript, aplicativo que vai te ajudar a economizar e gerir seu dinheiro.",
+        "ano": 2025,
+        "linguagem": "html, css e JavaScript",
+        "link": "https://github.com/pedrobungapaulo19/BungaFinancas/releases/download/bungafinancas/app-debug.apk"
+    },
+    {
+        "nome":"App: Blogueiro",
+        "descricao": "Desenvolvido em JavaScript, oferece uma experiência de blog dinâmica e rápida.",
+        "ano": 1995,
+        "linguagem": "JavaScript",
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+    },
+    {
+        "nome":"App: Data Analyzer",
+        "descricao": "Poderosa ferramenta de análise de dados e machine learning, construída em Python.",
+        "ano": 1991,
+        "linguagem": "Python",
+        "link": "https://www.python.org/doc/"
+    },
+    {
+        "nome":"App: Gerenciador Empresarial",
+        "descricao": "Software robusto para aplicações corporativas e grandes sistemas, usando Java.",
+        "ano": 1995,
+        "linguagem": "Java",
+        "link": "https://docs.oracle.com/en/java/"
+    },
+    {
+        "nome":"App: Web Service API",
+        "descricao": "API moderna e segura para serviços web e backend, desenvolvida com C#.",
+        "ano": 2000,
+        "linguagem": "C#",
+        "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+    },
+    {
+        "nome":"App: Game Engine",
+        "descricao": "Motor de jogo de alta performance, utilizando a velocidade e controle de C++.",
+        "ano": 1985,
+        "linguagem": "C++",
+        "link": "https://isocpp.org/get-started"
+    },
+    {
+        "nome":"App: E-commerce",
+        "descricao": "Plataforma de comércio eletrônico, otimizada para web com PHP.",
+        "ano": 1995,
+        "linguagem": "PHP",
+        "link": "https://www.php.net/manual/pt_BR/"
+    },
+    {
+        "nome":"App: Front-End Profissional",
+        "descricao": "Aplicação front-end escalável e com tipagem estática, construída com TypeScript.",
+        "ano": 2012,
+        "linguagem": "TypeScript",
+        "link": "https://www.typescriptlang.org/docs/"
+    },
+    {
+        "nome":"App: Desenvolvimento Ágil",
+        "descricao": "Framework de desenvolvimento rápido e produtivo, usando a filosofia Ruby.",
+        "ano": 1995,
+        "linguagem": "Ruby",
+        "link": "https://www.ruby-lang.org/pt/documentation/"
+    },
+    {
+        "nome":"App: Microserviços",
+        "descricao": "Serviços leves e eficientes para arquiteturas distribuídas, codificados em Go (Golang).",
+        "ano": 2009,
+        "linguagem": "Go",
+        "link": "https://go.dev/doc/"
+    }
+]
